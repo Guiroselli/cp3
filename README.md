@@ -6,12 +6,11 @@ Entrega base para o checkpoint em grupo sobre **recursão, memoização e grafos
 
 Preencher antes da entrega final:
 
-| Nome completo | RA |
-| --- | --- |
-| Integrante 1 | RA 1 |
-| Integrante 2 | RA 2 |
-| Integrante 3 | RA 3 |
-| Integrante 4 | RA 4 |
+
+| Guilherme Damasio Roselli | RM:571922 |
+| Lucas Miranda Leite | RM:570948 |
+| Antonio Lino | RM:571090 |
+
 
 Disciplina: **FIAP - Dynamic Programming**  
 Checkpoint: **Checkpoint 2 - Em grupo**
